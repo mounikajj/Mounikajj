@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=JUTTUKA%20MOUNIKA%20RANI&fontAlign=50&fontAlignY=38&fontSize=42&color=gradient&customColorList=2,4,6,8,10&fontColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=JUTTUKA%20MOUNIKA&fontAlign=50&fontAlignY=38&fontSize=42&color=gradient&customColorList=2,4,6,8,10&fontColor=ffffff" width="100%"/>
 
 <h3>Site Reliability Engineer • AWS • Observability • DevOps Engineer</h3>
 
@@ -43,14 +43,18 @@ Passionate about building reliable, scalable, self-healing and highly observable
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+[![Kibana](https://img.shields.io/badge/KIBANA-005571?style=for-the-badge&logo=elastic&logoColor=white)](https://www.elastic.co/guide/en/kibana/current/index.html)
+[![Dynatrace](https://img.shields.io/badge/DYNATRACE-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white)](https://docs.dynatrace.com/)
+[![Splunk](https://img.shields.io/badge/SPLUNK-000000?style=for-the-badge&logo=splunk&logoColor=white)](https://docs.splunk.com/)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
 
 </div>
 
@@ -67,11 +71,6 @@ Passionate about building reliable, scalable, self-healing and highly observable
 
 ## 📊 Monitoring & Observability
 
-<div align="center">
-
-<img src="images/observability-dashboard.png" width="90%" alt="SRE Observability Dashboard"/>
-
-</div>
 
 **Monitoring Tools:** Datadog | Grafana | Kibana | Splunk | Dynatrace | Prometheus | New Relic
 
@@ -136,11 +135,7 @@ Passionate about building reliable, scalable, self-healing and highly observable
 
 **Technologies:** Datadog, AWS EC2, CloudWatch, Grafana, Kibana
 
-<div align="center">
 
-<img src="images/aws-cloud.png" width="85%" alt="AWS Cloud Monitoring Architecture"/>
-
-</div>
 
 - Built an end-to-end observability solution using Datadog.
 - Integrated AWS EC2 and CloudWatch for metric collection and centralized logging.
@@ -240,22 +235,43 @@ VSM Degree College, Ramachandrapuram
 
 ## 📊 GitHub Statistics
 
+
+
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mounikajj&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+### 👩‍💻 Mounika's GitHub Overview
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mounikajj&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mounikajj&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mounikajj&theme=tokyonight&hide_border=true" width="70%"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mounikajj&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+### 🔥 Contribution Streak
+
+<img width="70%" src="https://streak-stats.demolab.com?user=mounikajj&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+### 🚀 Featured Projects
+
+[![DevOps Project](https://img.shields.io/badge/DevOps_Project-Explore-2496ED?style=for-the-badge&logo=github)](https://github.com/mounikajj/DevOps-project-1)
+
+[![Datadog SRE Monitoring](https://img.shields.io/badge/Datadog_SRE_Monitoring-Explore-632CA6?style=for-the-badge&logo=datadog)](https://github.com/mounikajj/datadog-sre-monitoring-Project)
 
 </div>
 
----
 
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient&customColorList=2,4,6,8,10" width="100%"/>
+
+
+
+
+
 
 **Thanks for visiting my GitHub profile!**
+
+
 
 </div>
