@@ -144,6 +144,21 @@ Passionate about building reliable, scalable, self-healing and highly observable
 - Performed log analysis using Kibana to identify root causes.
 - Applied SRE practices including proactive monitoring and structured incident response.
 
+
+ ### GitOps CI/CD Pipeline with Argo CD
+**Technologies:** Argo CD, Kubernetes, GitHub, Docker, GitOps, CI/CD
+- Designed and implemented a GitOps-based continuous delivery pipeline using Argo CD and Kubernetes, with 
+  GitHub as the single source of truth for application configuration and deployments.
+- Configured Argo CD automated synchronization to continuously reconcile the desired application state in Git 
+  with the Kubernetes cluster.
+- Containerized the application using Docker and deployed it to Kubernetes using declarative YAML manifests.
+- Implemented a deployment workflow where application configuration changes committed to Git are 
+  automatically synchronized with the Kubernetes environment.
+- Used Argo CD application health and synchronization status to improve deployment visibility and simplify 
+  troubleshooting.
+- Reduced manual Kubernetes deployment activities by applying Infrastructure-as-Code and GitOps principles
+  
+
 ---
 
 ## 🛠️ Technical Stack
